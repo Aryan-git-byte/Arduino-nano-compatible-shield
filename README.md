@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/81e46ca0-dc82-4b3f-96d2-4611112cff77?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # Arduino Nano Compatible Shield
 
 ## overview:
